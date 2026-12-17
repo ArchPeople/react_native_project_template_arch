@@ -14,7 +14,7 @@
 
 ## Quick Start 🎮
 
-Download the latest version [v3.2.0](https://github.com/ArchPeople/react_native_project_template_arch/archive/refs/tags/v3.2.0.zip)
+Download the latest version [v3.3.0](https://github.com/ArchPeople/react_native_project_template_arch/archive/refs/tags/v3.3.0.zip)
 
 Or check other versions in [releases](https://github.com/ArchPeople/react_native_project_template_arch/releases).
 
