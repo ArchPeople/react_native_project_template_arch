@@ -50,6 +50,7 @@ Essentials To ease your project setup. Here you can find:
 - ✅ Helpful utilities and extensions (see [general-helpers](src/core/general-helpers) for example)
 - ✅ Structured atomic design pattern for components (see [components](src/app/components) for example)
 - ✅ Everyone's favorite dark mode, is supported (see [systemMode](src/app/global-state/system-mode/systemMode.ts) hooks for usage)
+- ✅ Ready to serve claude [agents](.claude/agents/) with exceptional [skills](.claude/skills/)
 
 Check the [package.json](package.json) for packages versions.
 
