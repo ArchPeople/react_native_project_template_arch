@@ -163,7 +163,7 @@ export const LandingIntroductionSection: React.FC<LandingIntroductionSectionProp
             { textAlign: 'center' },
           ]}
         >
-          ver 3.3.0
+          ver 3.4.0
         </TextBase>
         <Gap
           height={

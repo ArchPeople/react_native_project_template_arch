@@ -1671,7 +1671,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-vector-icons-material-icons (14.0.0)
+  - react-native-vector-icons-material-icons (14.0.2)
   - React-NativeModulesApple (0.89.1):
     - hermes-engine
     - React-bridging
@@ -2147,7 +2147,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - RNReanimated (4.8.1):
+  - RNReanimated (4.9.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2171,38 +2171,12 @@ PODS:
     - ReactCodegen
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-    - RNReanimated/apple (= 4.8.1)
-    - RNReanimated/common (= 4.8.1)
-    - RNReanimated/view (= 4.8.1)
+    - RNReanimated/apple (= 4.9.0)
+    - RNReanimated/common (= 4.9.0)
+    - RNReanimated/view (= 4.9.0)
     - RNWorklets
     - Yoga
-  - RNReanimated/apple (4.8.1):
-    - hermes-engine
-    - RCTRequired
-    - RCTTypeSafety
-    - React-bridging
-    - React-Core
-    - React-Core-prebuilt
-    - React-cxxstableapi
-    - React-debug
-    - React-Fabric
-    - React-FabricImage
-    - React-featureflags
-    - React-graphics
-    - React-hermes
-    - React-ImageManager
-    - React-jsi
-    - React-NativeModulesApple
-    - React-RCTFabric
-    - React-renderercss
-    - React-rendererdebug
-    - React-utils
-    - ReactCodegen
-    - ReactCommon/turbomodule/core
-    - ReactNativeDependencies
-    - RNWorklets
-    - Yoga
-  - RNReanimated/common (4.8.1):
+  - RNReanimated/apple (4.9.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2228,7 +2202,33 @@ PODS:
     - ReactNativeDependencies
     - RNWorklets
     - Yoga
-  - RNReanimated/view (4.8.1):
+  - RNReanimated/common (4.9.0):
+    - hermes-engine
+    - RCTRequired
+    - RCTTypeSafety
+    - React-bridging
+    - React-Core
+    - React-Core-prebuilt
+    - React-cxxstableapi
+    - React-debug
+    - React-Fabric
+    - React-FabricImage
+    - React-featureflags
+    - React-graphics
+    - React-hermes
+    - React-ImageManager
+    - React-jsi
+    - React-NativeModulesApple
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactCodegen
+    - ReactCommon/turbomodule/core
+    - ReactNativeDependencies
+    - RNWorklets
+    - Yoga
+  - RNReanimated/view (4.9.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2305,7 +2305,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - RNWorklets (0.14.2):
+  - RNWorklets (0.15.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2329,10 +2329,10 @@ PODS:
     - ReactCodegen
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-    - RNWorklets/apple (= 0.14.2)
-    - RNWorklets/common (= 0.14.2)
+    - RNWorklets/apple (= 0.15.0)
+    - RNWorklets/common (= 0.15.0)
     - Yoga
-  - RNWorklets/apple (0.14.2):
+  - RNWorklets/apple (0.15.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2357,7 +2357,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - RNWorklets/common (0.14.2):
+  - RNWorklets/common (0.15.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2735,7 +2735,7 @@ SPEC CHECKSUMS:
   React-microtasksnativemodule: 9a78f60b4bf91a7731c259b33199a7c1f70af776
   React-mutationobservernativemodule: ac96ffd0e5eeeaad36e4d2451fc376f59563cd95
   react-native-safe-area-context: f240bd541c52942ff2b1904e9124e57a56ede020
-  react-native-vector-icons-material-icons: c62c72e4fa041a49e2cab6c760e4cb5c1343acb3
+  react-native-vector-icons-material-icons: 0452b18e23204e217ea1c06a9d5c85655d59dc33
   React-NativeModulesApple: 6710336db4e7f681d0c6a5c5348afc4705b0b38e
   React-networking: 53e2e426f860126e7816c5bf55affac1e526b4d6
   React-oscompat: 11c60adc0245a607f8a513dd65fcce0a7e5dbbae
@@ -2774,9 +2774,9 @@ SPEC CHECKSUMS:
   ReactCommon: 08a74d480097e3f7e21006b77f4c6d37b1f73e57
   ReactNativeDependencies: 890532ff89b1599792ad71429ec6a2b4f47a5907
   RNLocalize: 51495e1a85fa3f0f4bb128ab73ec15daba9e1bef
-  RNReanimated: ecfc4365e3a1fa93715eaab1a222532fa646a844
+  RNReanimated: 0e766da5f40ae76a224b53ff0bca558755a2b2e6
   RNScreens: e3f237337e7a16bf6bf1ab02323207b8a82d3688
-  RNWorklets: 20cace09bd7b430d48afa3265de2b39d0158a281
+  RNWorklets: c34a485888c9b7534b1e6be76e8d8bc8dd7935ed
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 

@@ -14,7 +14,7 @@
 
 ## Quick Start 🎮
 
-Download the latest version [v3.3.0](https://github.com/ArchPeople/react_native_project_template_arch/archive/refs/tags/v3.3.0.zip)
+Download the latest version [v3.4.0](https://github.com/ArchPeople/react_native_project_template_arch/archive/refs/tags/v3.4.0.zip)
 
 Or check other versions in [releases](https://github.com/ArchPeople/react_native_project_template_arch/releases).
 
@@ -50,6 +50,7 @@ Essentials To ease your project setup. Here you can find:
 - ✅ Helpful utilities and extensions (see [general-helpers](src/core/general-helpers) for example)
 - ✅ Structured atomic design pattern for components (see [components](src/app/components) for example)
 - ✅ Everyone's favorite dark mode, is supported (see [systemMode](src/app/global-state/system-mode/systemMode.ts) hooks for usage)
+- ✅ Ready to serve claude [agents](.claude/agents/) with exceptional [skills](.claude/skills/)
 
 Check the [package.json](package.json) for packages versions.
 
